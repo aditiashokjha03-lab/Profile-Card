@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <style>
+        .profile-card {
+            width: 300px;
+            height: 400px;
+            padding: 20px;
+            margin: auto;
+            border: 2px solid black;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            text-align: center;
+            background-color: #E6E6FA;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .profile-card:hover {
+            transform: scale(1.05);
+            box-shadow: 4px 4px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+        
+        .profile-img:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        h2 {
+            margin: 10px 0 5px;
+            font-family: 'Segoe UI', sans-serif;
+            color: #333;
+        }
+        
+        h5, p {
+            font-family: 'Segoe UI', sans-serif;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+  <div class="profile-card">
+    <img src="https://cdni.iconscout.com/illustration/premium/thumb/female-user-image-illustration-svg-download-png-6515859.png" alt="Profile Image" class="profile-img">
+    <h2>Evara Sharma</h2>
+    <h5>Web Developer & Nature Lover</h5>
+    <p>As a passionate and detail-oriented web developer with a strong foundation in front-end and back-end technologies, I am committed to designing and developing user-friendly and efficient web applications.</p>
+  </div>
+</body>
+</html>
